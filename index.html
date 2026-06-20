@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>⚙️Ripzyyy🔧</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Orbitron',sans-serif;
+}
+
+body{
+    background:#05091d;
+    color:white;
+    overflow-x:hidden;
+}
+
+/* LOADING */
+
+#loader{
+    position:fixed;
+    width:100%;
+    height:100vh;
+    background:#040816;
+    z-index:9999;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.percent{
+    font-size:70px;
+    font-weight:bold;
+}
+
+.bar{
+    width:80%;
+    height:8px;
+    background:#111;
+    border-radius:10px;
+    overflow:hidden;
+    margin-top:20px;
+}
+
+.progress{
+    height:100%;
+    width:0%;
+    background:linear-gradient(90deg,#ffffff,#00d4ff);
+}
+
+.status{
+    margin-top:20px;
+    color:#888;
+}
+
+/* BACKGROUND */
+
+.bg{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:
+    radial-gradient(circle at center,
+    rgba(70,80,255,.3),
+    transparent 50%);
+    z-index:-1;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:30px;
+}
+
+.hero-content h1{
+    font-size:48px;
+    line-height:1.2;
+}
+
+.hero-content span{
+    color:#29a8ff;
+}
+
+.hero-content p{
+    margin-top:20px;
+    color:#bcbcbc;
+}
+
+.btn{
+    margin-top:40px;
+    padding:18px 50px;
+    border:none;
+    border-radius:18px;
+    font-size:18px;
+    font-weight:bold;
+    color:white;
+    cursor:pointer;
+    background:linear-gradient(90deg,#3479ff,#00d4ff);
+    box-shadow:0 0 20px rgba(0,212,255,.5);
+}
+
+/* SECTION */
+
+.section-title{
+    text-align:center;
+    font-size:30px;
+    margin-bottom:30px;
+}
+
+.products{
+    max-width:1000px;
+    margin:auto;
+    padding:30px;
+}
+
+.card{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px;
+    margin-bottom:20px;
+    border-radius:20px;
+
+    background:rgba(255,255,255,.04);
+    backdrop-filter:blur(10px);
+
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.card h3{
+    margin-bottom:10px;
+}
+
+.price{
+    color:#00d4ff;
+    font-size:25px;
+    font-weight:bold;
+}
+
+.order{
+    text-decoration:none;
+    color:white;
+    padding:15px 35px;
+    border-radius:15px;
+
+    background:
+    linear-gradient(90deg,#3479ff,#00d4ff);
+
+    font-weight:bold;
+}
+
+/* INFO BOX */
+
+.info{
+    max-width:1000px;
+    margin:50px auto;
+    padding:25px;
+    border-radius:20px;
+    text-align:center;
+
+    background:rgba(255,255,255,.05);
+}
+
+.info h2{
+    margin-bottom:15px;
+}
+
+.footer{
+    text-align:center;
+    padding:30px;
+    color:#888;
+}
+
+@media(max-width:700px){
+
+.hero-content h1{
+    font-size:34px;
+}
+
+.card{
+    flex-direction:column;
+    gap:20px;
+    text-align:center;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<div class="bg"></div>
+
+<div id="loader">
+    <div class="percent">0%</div>
+
+    <div class="bar">
+        <div class="progress"></div>
+    </div>
+
+    <div class="status">
+             FILE VIPP KHUSUS OB53
+    </div>
+</div>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>
+WEBSITE LIST FILE VIP
+<br>
+BY <span>⚙️Ripzyy⚙️</span>
+</h1>
+
+<p>
+Semua produk telah diuji dan siap digunakan
+</p>
+
+<button class="btn"
+onclick="document.getElementById('produk').scrollIntoView({behavior:'smooth'})">
+LIHAT PRODUK
+</button>
+
+</div>
+
+</section>
+
+<div class="info">
+
+<h2>🔥🔥🔥🔥🔥🔥🔥Ripzyy🔥🔥🔥🔥🔥🔥🔥<h2>
+
+<p>
+Semua produk sudah dites dan dijamin berfungsi dengan baik.
+</p>
+
+</div>
+
+<section class="products" id="produk">
+
+<h2 class="section-title">
+📦 File Vip Ripzyy store
+</h2>
+
+<div class="card">
+<div>
+<h3>Drag Hs 100℅⚙️</h3>
+<div class="price">Rp25.000</div>
+</div>
+
+<a class="order"
+href="https://wa.me/87747688116">
+ORDER
+</a>
+</div>
+
+<div class="card">
+<div>
+<h3>☠️ Aimlock X Aimfock ☠️</h3>
+<div class="price">Rp35.000</div>
+</div>
+
+<a class="order"
+href="https://wa.me/6287747688116">
+ORDER
+</a>
+</div>
+
+<div class="card">
+<div>
+<h3>Holo Senjata Sg aman ss 00</h3>
+<div class="price">Rp15.000</div>
+</div>
+
+<a class="order"
+href="https://wa.me/6287747688116">
+ORDER
+</a>
+</div>
+
+<div class="card">
+<div>
+<h3>Badan hs Brutalll🔥🔥🔥</h3>
+<div class="price">Rp45.000</div>
+</div>
+
+<a class="order"
+href="https://wa.me/6287747688116">
+ORDER
+</a>
+</div>
+
+<div class="card">
+<div>
+<h3>Mod Menu Vip brutalll Safe </h3>
+<div class="price">Rp15.000</div>
+</div>
+
+<a class="order"
+href="https://wa.me/6287747688116">
+ORDER
+</a>
+</div>
+
+<div class="card">
+<div>
+<h3>🔥 HEDLOCK 100℅ ☠️ </h3>
+<div class="price">Rp30.000</div>
+</div>
+
+<a class="order"
+href="https://wa.me/6287747688116">
+ORDER
+</a>
+</div>
+
+</section>
+
+<div class="footer">
+© 2026 Ripzyyy di jamin work
+</div>
+
+<script>
+
+let count=0;
+
+const percent=document.querySelector(".percent");
+const progress=document.querySelector(".progress");
+
+let interval=setInterval(()=>{
+
+count++;
+
+percent.innerHTML=count+"%";
+progress.style.width=count+"%";
+
+if(count>=100){
+
+clearInterval(interval);
+
+setTimeout(()=>{
+
+document.getElementById("loader").style.display="none";
+
+},500);
+
+}
+
+},25);
+
+</script>
+
+</body>
+</html>
